@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Aura Group International</title>
+<meta name="description" content="Aura Group International designs, builds, and manages commercial and residential developments across East Africa, alongside international investors and design partners.">
+
+<meta property="og:title" content="About — Aura Group International">
+<meta property="og:description" content="A regional firm with a global standard.">
+<meta property="og:image" content="assets/images/og-image.jpg">
+
+<link rel="icon" href="assets/images/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- styles.css supplies the shared header, mobile menu, buttons and brand tokens -->
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="about.css">
+</head>
+<body>
+<div class="concept-banner">Concept website. The company, projects, partners, people and figures are fictional.</div>
+
+<!--
+  MEDIA NEEDED for this page (all optional — the page still renders without them):
+    assets/images/about-hero.jpg      16:9 hero background, dark and calm on the left for text
+    assets/images/about-story.jpg     portrait, about 4:5 (team on site, studio, or a finished building)
+    assets/images/partners/*          partner logos, if you swap the text placeholders for <img> tags
+    assets/images/team/team-01.jpg ... team-04.jpg   portraits, 4:5, same lighting and background
+  TO EDIT BEFORE LAUNCH: every [bracketed] placeholder (founding year, city, country,
+  number of markets, partner names, team names and roles).
+-->
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+   <a href="index.html" class="nav-mark">
+      <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+      <span class="nav-mark-text">
+        <span class="n1">Aura Group</span>
+        <span class="n2">International</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="developments.html">Developments</a>
+      <a href="residences.html">Residences</a>
+      <a href="about.html" class="active" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-outline btn-small" data-magnetic>Enquire now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="developments.html">Developments</a>
+    <a href="residences.html">Residences</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="contact.html" class="btn btn-fill">Enquire now</a>
+</div>
+
+<main id="main" class="ab">
+ 
+  <!-- ======================= INTRO ======================= -->
+  <section class="ab-intro">
+    <div class="ab-wrap">
+      <span class="ab-label ab-label--light">About us</span>
+      <h1 class="ab-title">A regional firm with a global standard.</h1>
+      <p class="ab-lead">
+        Aura Group International designs, builds, and manages commercial and
+        residential developments across East Africa, working alongside
+        international investors and design partners.
+      </p>
+    </div>
+  </section>
+ 
+  <!-- ======================= STORY ======================= -->
+  <section class="ab-story">
+    <div class="ab-wrap">
+      <div class="ab-story-grid">
+ 
+        <div class="ab-story-frame" data-ab-reveal>
+          <div class="ab-story-img" style="background-image:url('assets/about-story.jpg');"></div>
+        </div>
+ 
+        <div class="ab-story-text" data-ab-reveal>
+          <span class="ab-label">Our story</span>
+          <h2 class="ab-statement">We believe a building should perform for decades, not just photograph well.</h2>
+          <p>
+            Aura Group was founded in [year] in [city, country] to close the gap
+            between ambitious design and reliable delivery. Too many projects in the
+            region were either well drawn and poorly built, or built quickly and
+            never designed to last.
+          </p>
+          <p>
+            Today we are a team of architects, engineers, and project managers
+            delivering developments across [number] East African markets. We bring in
+            international investors and specialist design partners where a project
+            calls for them, and keep one accountable team responsible from the first
+            sketch to the last handover.
+          </p>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ======================= VALUES ======================= -->
+  <section class="ab-values">
+    <div class="ab-wrap">
+      <div class="ab-values-head" data-ab-reveal>
+        <span class="ab-label ab-label--light">How we work</span>
+        <h2 class="ab-h2">Four commitments behind every project.</h2>
+      </div>
+      <ul class="ab-values-grid">
+          <li class="ab-value" data-ab-reveal>
+            <h3 class="ab-value-title">Designed for the climate</h3>
+            <p class="ab-value-desc">Orientation, shading, ventilation, and materials chosen for equatorial sun and seasonal rain, so buildings stay comfortable and cost less to run.</p>
+          </li>
+          <li class="ab-value" data-ab-reveal>
+            <h3 class="ab-value-title">Transparent from day one</h3>
+            <p class="ab-value-desc">Clear budgets, schedules, and progress reporting, so investors and clients always know where their money and their project stand.</p>
+          </li>
+          <li class="ab-value" data-ab-reveal>
+            <h3 class="ab-value-title">Local expertise, global partners</h3>
+            <p class="ab-value-desc">Regional knowledge of land, regulation, and supply chains, combined with international design and capital where it adds value.</p>
+          </li>
+          <li class="ab-value" data-ab-reveal>
+            <h3 class="ab-value-title">Accountable through handover</h3>
+            <p class="ab-value-desc">One team owns the outcome, from the first drawing to the day the keys change hands, and beyond through asset management.</p>
+          </li>
+      </ul>
+    </div>
+  </section>
+ 
+  <!-- ======================= PARTNERS ======================= -->
+  <section class="ab-partners">
+    <div class="ab-wrap">
+      <div data-ab-reveal>
+        <span class="ab-label">Our partners</span>
+        <h2 class="ab-h2">Local roots, international partners.</h2>
+        <p class="ab-partners-sub">
+          We work alongside investors, design studios, and specialist engineers
+          from [regions] to bring global standards to regional projects.
+        </p>
+      </div>
+      <!-- Partner logos: place partner-01.png ... partner-05.png in assets/images/partners/
+           (transparent PNG, dark navy logo, about 400px wide). If a file is missing, the
+           partner's name shows as text instead, so the card is never blank. -->
+      <ul class="ab-partner-grid">
+        <li class="ab-partner" data-ab-reveal>
+          <span class="ab-partner-logo">
+            <img src="assets/partner-01.jpg" alt="Kestrel &amp; Vane Architects" width="200" height="56" loading="lazy" decoding="async">
+            <span class="ab-partner-name">Kestrel &amp; Vane Architects</span>
+          </span>
+          <span class="ab-partner-type">International design studio</span>
+        </li>
+        <li class="ab-partner" data-ab-reveal>
+          <span class="ab-partner-logo">
+            <img src="assets/partner-02.jpg" alt="Nilewater Capital" width="200" height="56" loading="lazy" decoding="async">
+            <span class="ab-partner-name">Nilewater Capital</span>
+          </span>
+          <span class="ab-partner-type">Investment fund</span>
+        </li>
+        <li class="ab-partner" data-ab-reveal>
+          <span class="ab-partner-logo">
+            <img src="assets/partner-03.jpg" alt="Orrin Structural Group" width="200" height="56" loading="lazy" decoding="async">
+            <span class="ab-partner-name">Orrin Structural Group</span>
+          </span>
+          <span class="ab-partner-type">Structural engineering</span>
+        </li>
+        <li class="ab-partner" data-ab-reveal>
+          <span class="ab-partner-logo">
+            <img src="assets/partner-04.jpg" alt="Savanna Green Consulting" width="200" height="56" loading="lazy" decoding="async">
+            <span class="ab-partner-name">Savanna Green Consulting</span>
+          </span>
+          <span class="ab-partner-type">Sustainability and climate design</span>
+        </li>
+        <li class="ab-partner" data-ab-reveal>
+          <span class="ab-partner-logo">
+            <img src="assets/partner-05.jpg" alt="Lakeshore Infrastructure Fund" width="200" height="56" loading="lazy" decoding="async">
+            <span class="ab-partner-name">Lakeshore Infrastructure Fund</span>
+          </span>
+          <span class="ab-partner-type">Project finance</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+ 
+  <!-- ======================= TEAM ======================= -->
+  <section class="ab-team">
+    <div class="ab-wrap">
+      <div data-ab-reveal>
+        <span class="ab-label ab-label--light">Our team</span>
+        <h2 class="ab-h2">The people behind the buildings.</h2>
+      </div>
+      <ul class="ab-team-grid">
+          <li class="ab-member" data-ab-reveal>
+            <div class="ab-member-photo"><div style="background-image:url('assets/team-01.jpg');"></div></div>
+            <h3 class="ab-member-name">Deng Majok</h3>
+            <p class="ab-member-role">Founder and Managing Director</p>
+          </li>
+          <li class="ab-member" data-ab-reveal>
+            <div class="ab-member-photo"><div style="background-image:url('assets/team-02.jpg');"></div></div>
+            <h3 class="ab-member-name">Amina Hassan</h3>
+            <p class="ab-member-role">Head of Architecture</p>
+          </li>
+          <li class="ab-member" data-ab-reveal>
+            <div class="ab-member-photo"><div style="background-image:url('assets/team-03.jpg');"></div></div>
+            <h3 class="ab-member-name">Hussein Ahmed</h3>
+            <p class="ab-member-role">Head of Engineering and Construction</p>
+          </li>
+          <li class="ab-member" data-ab-reveal>
+            <div class="ab-member-photo"><div style="background-image:url('assets/team-04.jpg');"></div></div>
+            <h3 class="ab-member-name">Grace Agnes</h3>
+            <p class="ab-member-role">Director, Investment and Partnerships</p>
+          </li>
+      </ul>
+    </div>
+  </section>
+ 
+  <!-- ======================= CLOSING CTA ======================= -->
+  <section class="ab-cta">
+    <div class="ab-wrap" data-ab-reveal>
+      <h2 class="ab-h2">Let's build something that lasts.</h2>
+      <p class="ab-cta-sub">Tell us about your development, investment, or residence. We'll take it from there.</p>
+      <div class="ab-cta-buttons">
+        <a href="contact.html" class="ab-btn ab-btn--fill" data-magnetic>Start a conversation</a>
+        <a href="developments.html" class="ab-btn ab-btn--outline" data-magnetic>View our developments</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER — closing section (not numbered)
+     ========================================================= -->
+<footer class="ft" id="site-footer">
+  <div class="ft-inner">
+
+    <div class="ft-top">
+
+      <div class="ft-brand" data-ft-reveal>
+        <a href="index.html" class="nav-mark">
+         <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+          <span class="nav-mark-text">
+           <span class="n1">Aura Group</span>
+           <span class="n2">International</span>
+          </span>
+        </a>
+        <p class="ft-tagline">
+          Architecture, engineering, and construction across East Africa —
+          delivered in partnership with international investors and design firms.
+        </p>
+      </div>
+
+      <nav class="ft-col" aria-label="Explore" data-ft-reveal>
+        <h3 class="ft-heading">Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="developments.html">Developments</a></li>
+          <li><a href="residences.html">Residences</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="ft-col" aria-label="Services" data-ft-reveal>
+        <h3 class="ft-heading">What we do</h3>
+        <ul>
+          <li><a href="index.html#services">Design</a></li>
+          <li><a href="index.html#services">Build</a></li>
+          <li><a href="index.html#services">Manage</a></li>
+          <li><a href="index.html#services">Invest</a></li>
+        </ul>
+      </nav>
+
+      <div class="ft-col" data-ft-reveal>
+        <h3 class="ft-heading">Get in touch</h3>
+        <address class="ft-address">
+          Moi Avenue<br>
+          Nairobi, Kenya
+        </address>
+        <ul>
+          <li><a href="#">contact@example.com</a></li>
+          <li><a href="#">+256 700 000 000/ +254 700 000 000</a></li>
+        </ul>
+        <ul class="ft-social">
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- giant closing wordmark: JS splits it into letters and fits it to the width -->
+    <div class="ft-wordmark-wrap" aria-hidden="true">
+      <div class="ft-wordmark" id="ftWordmark">AURA GROUP</div>
+      <span class="ft-wordmark-sub">International</span>
+    </div>
+
+    <div class="ft-bottom">
+      <p class="ft-copy">© <span id="ftYear">2026</span> Aura Group International. All rights reserved.</p>
+      <p class="ft-copy"> Concept project by P. Waat Gai</p> 
+      <div class="ft-legal">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+      </div>
+      <button class="ft-top-btn" id="ftTopBtn" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 20V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</footer>
+
+<!-- =========================================================
+     FLOATING WHATSAPP BUTTON (bottom right, site-wide)
+     ========================================================= -->
+<a class="wa-float"
+   href="https://wa.me/message/JAJZNVM3M2VTN1"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Aura Group on WhatsApp">
+
+  <span class="wa-label" aria-hidden="true">Chat with the dev on WhatsApp</span>
+
+  <span class="wa-icon">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <!-- chat bubble with tail -->
+      <path fill="currentColor" d="M16 3C8.82 3 3 8.82 3 16c0 2.4.66 4.65 1.8 6.58L3.2 28.8l6.4-1.58A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3z"/>
+      <!-- phone handset -->
+      <path fill="#fff" transform="translate(7.2 7.2) scale(0.7)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </svg>
+  </span>
+</a>
+
+<script src="about.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

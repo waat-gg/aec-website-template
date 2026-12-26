@@ -1,0 +1,12 @@
+# Netlify reads this file from the root of your site.
+# Images and video rarely change, so visitors keep them for a week after the first visit.
+# If you replace an image, give it a new file name (for example dev-02-v2.jpg) so everyone sees the new one.
+/assets/*
+  Cache-Control: public, max-age=604800
+
+# CSS and JavaScript are checked again after an hour, so your edits reach visitors quickly.
+/*.css
+  Cache-Control: public, max-age=3600
+
+/*.js
+  Cache-Control: public, max-age=3600

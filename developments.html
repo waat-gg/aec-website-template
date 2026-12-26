@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developments — Aura Group International</title>
+<meta name="description" content="Commercial, residential, and mixed-use developments by Aura Group International across East Africa, from first sketch to long-term management.">
+
+<meta property="og:title" content="Developments — Aura Group International">
+<meta property="og:description" content="Developments built to perform, across East Africa.">
+<meta property="og:image" content="assets/images/og-image.jpg">
+
+<link rel="icon" href="assets/images/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- styles.css supplies the shared header, mobile menu, buttons and brand tokens -->
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="developments.css">
+</head>
+<body>
+<div class="concept-banner">Concept website. The company, projects, partners, people and figures are fictional.</div>
+
+<!--
+  MEDIA for this page:
+    assets/images/portfolio/dev-01.jpg ... dev-06.jpg   the SAME six images used in the homepage
+                                                        "Selected work" section (4:5 crops work best)
+    assets/images/developments-hero.jpg                 optional 16:9 page-hero background,
+                                                        dark and calm on the left for the headline
+  TO EDIT BEFORE LAUNCH: the six projects below are fictional placeholders. Replace each
+  project's name, location, category, status, size, scale, date, role and description with
+  real portfolio data. To add a project, copy one <li class="dv-card"> block; its
+  data-category must be commercial, residential, or mixed-use to work with the filter.
+-->
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="nav-mark">
+      <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+      <span class="nav-mark-text">
+        <span class="n1">Aura Group</span>
+        <span class="n2">International</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="developments.html" class="active" aria-current="page">Developments</a>
+      <a href="residences.html">Residences</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-outline btn-small" data-magnetic>Enquire now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="developments.html">Developments</a>
+    <a href="residences.html">Residences</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="contact.html" class="btn btn-fill">Enquire now</a>
+</div>
+
+<main id="main" class="dv">
+
+  <!-- ======================= INTRO ======================= -->
+  <section class="dv-intro">
+    <div class="dv-wrap">
+      <span class="dv-label">Developments</span>
+      <h1 class="dv-title">Developments built to perform.</h1>
+      <p class="dv-lead">
+        A selection of commercial, residential, and mixed-use projects across
+        East Africa, from first sketch to long-term management.
+      </p>
+    </div>
+  </section>
+
+  <!-- ======================= PORTFOLIO ======================= -->
+  <section class="dv-portfolio" aria-label="Project portfolio">
+    <div class="dv-wrap">
+
+      <div class="dv-toolbar" data-dv-reveal>
+        <div class="dv-filters" role="group" aria-label="Filter projects by type">
+          <button class="dv-chip" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="dv-chip" type="button" data-filter="commercial" aria-pressed="false">Commercial</button>
+          <button class="dv-chip" type="button" data-filter="residential" aria-pressed="false">Residential</button>
+          <button class="dv-chip" type="button" data-filter="mixed-use" aria-pressed="false">Mixed-use</button>
+        </div>
+        <p class="dv-count" id="dvCount" aria-live="polite">Showing 6 projects</p>
+      </div>
+
+      <ul class="dv-grid" id="dvGrid">
+        <li class="dv-card" data-category="mixed-use" data-dv-reveal>
+          <button class="dv-card-btn" type="button" aria-haspopup="dialog" aria-label="View details: The Meridian">
+            <span class="dv-card-media" style="background-image:url('assets/dev-01.jpg');"></span>
+            <span class="dv-card-scrim"></span>
+            <span class="dv-status">Completed</span>
+            <span class="dv-card-caption">
+              <span class="dv-card-name">The Meridian</span>
+              <span class="dv-card-meta">
+                <span>Juba, South Sudan</span>
+                <span class="dv-card-type">Mixed-use</span>
+              </span>
+            </span>
+            <span class="dv-card-plus" aria-hidden="true"></span>
+          </button>
+          <div class="dv-data" hidden data-img="assets/dev-01.jpg" data-location="Juba, South Sudan" data-size="38,000 m²" data-scale="Twin towers, 24 floors" data-when="Completed 2025" data-role="Design, Build, Manage">
+            <p class="dv-data-desc">Twin stacked towers rising from a landscaped podium, combining ground-floor retail, offices, and homes. Offset floors create planted terraces and deep shade, which cut cooling demand in the equatorial sun.</p>
+          </div>
+        </li>
+        <li class="dv-card" data-category="residential" data-dv-reveal>
+          <button class="dv-card-btn" type="button" aria-haspopup="dialog" aria-label="View details: The Crest">
+            <span class="dv-card-media" style="background-image:url('assets/dev-02-con.jpg');"></span>
+            <span class="dv-card-scrim"></span>
+            <span class="dv-status dv-status--building">Under construction</span>
+            <span class="dv-card-caption">
+              <span class="dv-card-name">The Crest</span>
+              <span class="dv-card-meta">
+                <span>Muyenga, Uganda</span>
+                <span class="dv-card-type">Residential</span>
+              </span>
+            </span>
+            <span class="dv-card-plus" aria-hidden="true"></span>
+          </button>
+          <div class="dv-data" hidden data-img="assets/dev-02.jpg" data-location="Muyenga, Uganda" data-size="640 m²" data-scale="Private residence, 3 levels" data-when="Due 2027" data-role="Design, Build">
+            <p class="dv-data-desc">A private hillside residence set into a wooded slope above Kampala. Concrete and timber-clad volumes step down the hill, with cantilevered terraces, floor-to-ceiling glazing, and a lower-level carport. Retaining walls and planting are designed to stabilise the slope and keep the house cool.</p>
+          </div>
+        </li>
+        <li class="dv-card" data-category="commercial" data-dv-reveal>
+          <button class="dv-card-btn" type="button" aria-haspopup="dialog" aria-label="View details: Highland Business Park">
+            <span class="dv-card-media" style="background-image:url('assets/dev-03.jpg');"></span>
+            <span class="dv-card-scrim"></span>
+            <span class="dv-status">Completed</span>
+            <span class="dv-card-caption">
+              <span class="dv-card-name">Highland Business Park</span>
+              <span class="dv-card-meta">
+                <span>Nairobi, Kenya</span>
+                <span class="dv-card-type">Commercial</span>
+              </span>
+            </span>
+            <span class="dv-card-plus" aria-hidden="true"></span>
+          </button>
+          <div class="dv-data" hidden data-img="assets/dev-03.jpg" data-location="Nairobi, Kenya" data-size="22,000 m²" data-scale="Low-rise campus" data-when="Completed 2024" data-role="Design, Build, Invest">
+            <p class="dv-data-desc">Low-rise offices wrapped in timber screens, with planted roofs, rooftop solar, and a shaded public plaza. Designed for tenants who want sustainable, human-scale workplaces instead of a single tower.</p>
+          </div>
+        </li>
+        <li class="dv-card" data-category="residential" data-dv-reveal>
+          <button class="dv-card-btn" type="button" aria-haspopup="dialog" aria-label="View details: Aura Horizon Villa">
+            <span class="dv-card-media" style="background-image:url('assets/dev-04.jpg');"></span>
+            <span class="dv-card-scrim"></span>
+            <span class="dv-status">Completed</span>
+            <span class="dv-card-caption">
+              <span class="dv-card-name">Aura Horizon Villa</span>
+              <span class="dv-card-meta">
+                <span>Kigali, Rwanda</span>
+                <span class="dv-card-type">Residential</span>
+              </span>
+            </span>
+            <span class="dv-card-plus" aria-hidden="true"></span>
+          </button>
+          <div class="dv-data" hidden data-img="assets/dev-04.jpg" data-location="Kigali, Rwanda" data-size="520 m²" data-scale="Villa on 3 terraces" data-when="Completed 2025" data-role="Design, Build, Manage">
+            <p class="dv-data-desc">A hillside villa stepped into Kigali's slope in terraces, with an infinity pool and open views over the city. Retaining walls and planting follow the contours of the land instead of cutting against them.</p>
+          </div>
+        </li>
+        <li class="dv-card" data-category="commercial" data-dv-reveal>
+          <button class="dv-card-btn" type="button" aria-haspopup="dialog" aria-label="View details: The Exchange Arcade">
+            <span class="dv-card-media" style="background-image:url('assets/dev-05-plan.jpg');"></span>
+            <span class="dv-card-scrim"></span>
+            <span class="dv-status">In planning</span>
+            <span class="dv-card-caption">
+              <span class="dv-card-name">The Exchange Arcade</span>
+              <span class="dv-card-meta">
+                <span>Dar es Salaam, Tanzania</span>
+                <span class="dv-card-type">Commercial</span>
+              </span>
+            </span>
+            <span class="dv-card-plus" aria-hidden="true"></span>
+          </button>
+          <div class="dv-data" hidden data-img="assets/dev-05.jpg" data-location="Dar es Salaam, Tanzania" data-size="31,000 m²" data-scale="Offices and arcade retail" data-when="Due 2028" data-role="Design, Invest">
+            <p class="dv-data-desc">A waterfront office and retail complex that sets glass volumes above a shaded stone arcade, with the working harbour as its backdrop. Ground-floor shops and a public promenade open the building to the water.</p>
+          </div>
+        </li>
+        <li class="dv-card" data-category="residential" data-dv-reveal>
+          <button class="dv-card-btn" type="button" aria-haspopup="dialog" aria-label="View details: Entoto View Residences">
+            <span class="dv-card-media" style="background-image:url('assets/dev-06-con.jpg');"></span>
+            <span class="dv-card-scrim"></span>
+            <span class="dv-status dv-status--building">Under construction</span>
+            <span class="dv-card-caption">
+              <span class="dv-card-name">Entoto View Residences</span>
+              <span class="dv-card-meta">
+                <span>Addis Ababa, Ethiopia</span>
+                <span class="dv-card-type">Residential</span>
+              </span>
+            </span>
+            <span class="dv-card-plus" aria-hidden="true"></span>
+          </button>
+          <div class="dv-data" hidden data-img="assets/dev-06.jpg" data-location="Addis Ababa, Ethiopia" data-size="17,200 m²" data-scale="120 apartments" data-when="Due 2027" data-role="Design, Build, Invest">
+            <p class="dv-data-desc">A mid-rise apartment cluster stepping up the hillside toward Entoto Mountain, with terracotta and local stone facades, terraced gardens, and shared courtyards for Addis's growing urban demand.</p>
+          </div>
+        </li>
+      </ul>
+
+      <p class="dv-empty" id="dvEmpty" hidden>No projects in this category yet.</p>
+
+    </div>
+  </section>
+
+  <!-- ======================= CLOSING CTA ======================= -->
+  <section class="dv-cta">
+    <div class="dv-wrap" data-dv-reveal>
+      <h2 class="dv-cta-title">Have a site or a brief in mind?</h2>
+      <p class="dv-cta-sub">
+        Tell us about your development and we'll show you how we would approach
+        it, from feasibility to handover.
+      </p>
+      <div class="dv-cta-buttons">
+        <a href="contact.html?topic=development" class="dv-btn dv-btn--fill" data-magnetic>Discuss a development</a>
+        <a href="contact.html?topic=visit" class="dv-btn dv-btn--outline" data-magnetic>Book a site visit</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= PROJECT DETAIL DIALOG ======================= -->
+<dialog class="dv-dialog" id="dvDialog" aria-labelledby="dvDlgTitle">
+  <button class="dv-dialog-close" id="dvDlgClose" type="button" aria-label="Close project details">
+    <span></span><span></span>
+  </button>
+  <div class="dv-dialog-grid">
+    <div class="dv-dialog-media" id="dvDlgMedia" role="img" aria-label="Project image"></div>
+    <div class="dv-dialog-body">
+      <p class="dv-dialog-kicker">
+        <span id="dvDlgStatus"></span>
+        <span id="dvDlgType"></span>
+        <span id="dvDlgLoc"></span>
+      </p>
+      <h2 class="dv-dialog-title" id="dvDlgTitle"></h2>
+      <p class="dv-dialog-desc" id="dvDlgDesc"></p>
+      <dl class="dv-facts">
+        <div><dt>Size</dt><dd id="dvDlgSize"></dd></div>
+        <div><dt>Scale</dt><dd id="dvDlgScale"></dd></div>
+        <div><dt>Delivery</dt><dd id="dvDlgWhen"></dd></div>
+        <div><dt>Our role</dt><dd id="dvDlgRole"></dd></div>
+      </dl>
+      <a class="dv-dialog-cta" href="contact.html?topic=development">Discuss a similar project</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- =========================================================
+     FOOTER — closing section (not numbered)
+     ========================================================= -->
+<footer class="ft" id="site-footer">
+  <div class="ft-inner">
+
+    <div class="ft-top">
+
+      <div class="ft-brand" data-ft-reveal>
+        <a href="index.html" class="nav-mark">
+         <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+          <span class="nav-mark-text">
+           <span class="n1">Aura Group</span>
+           <span class="n2">International</span>
+          </span>
+        </a>
+        <p class="ft-tagline">
+          Architecture, engineering, and construction across East Africa —
+          delivered in partnership with international investors and design firms.
+        </p>
+      </div>
+
+      <nav class="ft-col" aria-label="Explore" data-ft-reveal>
+        <h3 class="ft-heading">Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="developments.html">Developments</a></li>
+          <li><a href="residences.html">Residences</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="ft-col" aria-label="Services" data-ft-reveal>
+        <h3 class="ft-heading">What we do</h3>
+        <ul>
+          <li><a href="index.html#services">Design</a></li>
+          <li><a href="index.html#services">Build</a></li>
+          <li><a href="index.html#services">Manage</a></li>
+          <li><a href="index.html#services">Invest</a></li>
+        </ul>
+      </nav>
+
+      <div class="ft-col" data-ft-reveal>
+        <h3 class="ft-heading">Get in touch</h3>
+        <address class="ft-address">
+          Moi Avenue<br>
+          Nairobi, Kenya
+        </address>
+        <ul>
+          <li><a href="#">contact@example.com</a></li>
+          <li><a href="#">+256 700 000 000/ +254 700 000 000</a></li>
+        </ul>
+        <ul class="ft-social">
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- giant closing wordmark: JS splits it into letters and fits it to the width -->
+    <div class="ft-wordmark-wrap" aria-hidden="true">
+      <div class="ft-wordmark" id="ftWordmark">AURA GROUP</div>
+      <span class="ft-wordmark-sub">International</span>
+    </div>
+
+    <div class="ft-bottom">
+      <p class="ft-copy">© <span id="ftYear">2026</span> Aura Group International. All rights reserved.</p>
+      <p class="ft-copy"> Concept project by Cephas Waat Gai</p> 
+      <div class="ft-legal">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+      </div>
+      <button class="ft-top-btn" id="ftTopBtn" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 20V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</footer>
+
+<!-- =========================================================
+     FLOATING WHATSAPP BUTTON (bottom right, site-wide)
+     ========================================================= -->
+<a class="wa-float"
+   href="https://wa.me/message/JAJZNVM3M2VTN1"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Aura Group on WhatsApp">
+
+  <span class="wa-label" aria-hidden="true">Chat with the dev on WhatsApp</span>
+
+  <span class="wa-icon">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <!-- chat bubble with tail -->
+      <path fill="currentColor" d="M16 3C8.82 3 3 8.82 3 16c0 2.4.66 4.65 1.8 6.58L3.2 28.8l6.4-1.58A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3z"/>
+      <!-- phone handset -->
+      <path fill="#fff" transform="translate(7.2 7.2) scale(0.7)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </svg>
+  </span>
+</a>
+
+<script src="script.js"></script>
+<script src="development.js"></script>
+</body>
+</html>

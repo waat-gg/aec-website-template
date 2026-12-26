@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aura Group International — Building East Africa's Future</title>
+<meta name="description" content="Aura Group International designs and delivers commercial and residential landmarks across East Africa, in partnership with international investors and design firms.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Aura Group International">
+<meta property="og:description" content="We build what East Africa is becoming.">
+<meta property="og:image" content="assets/images/og-image.jpg">
+
+<link rel="icon" href="assets/images/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="preload" as="image" href="assets/hero-poster.jpg" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="concept-banner">Concept website. The company, projects, partners, people and figures are fictional.</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============================================= -->
+<!-- HEADER — reusable across every future page      -->
+<!-- ============================================= -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="nav-mark">
+      <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+      <span class="nav-mark-text">
+        <span class="n1">Aura Group</span>
+        <span class="n2">International</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <a href="index.html" class="active">Home</a>
+      <a href="developments.html">Developments</a>
+      <a href="residences.html">Residences</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-outline btn-small" data-magnetic>Enquire now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Full-screen mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="developments.html">Developments</a>
+    <a href="residences.html">Residences</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="contact.html" class="btn btn-fill">Enquire now</a>
+</div>
+
+<main id="main">
+
+  <!-- ============================================= -->
+  <!-- HERO — autoplay/loop video, scroll adds zoom    -->
+  <!-- ============================================= -->
+  <section class="hero-scaffold" id="heroScaffold">
+    <div class="hero-pin">
+
+      <div class="hero-visual">
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/hero-poster.jpg">
+        </video>
+        <script>
+          /* Pick the lightest video for this device BEFORE the browser starts downloading:
+             phones get the small 854px encodes, "Data Saver" / 2G visitors get only the poster image. */
+          (function () {
+            var v = document.getElementById('heroVideo');
+            if (!v) return;
+            var c = navigator.connection || {};
+            if (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')) {
+              v.removeAttribute('autoplay');
+              v.preload = 'none';
+              return;
+            }
+            var base = window.innerWidth < 768 ? 'assets/hero-transform-mobile' : 'assets/hero-transform';
+            [['webm', 'video/webm'], ['mp4', 'video/mp4']].forEach(function (f) {
+              var s = document.createElement('source');
+              s.src = base + '.' + f[0];
+              s.type = f[1];
+              v.appendChild(s);
+            });
+          })();
+        </script>
+
+        <div class="blueprint-grid" id="blueprintGrid" aria-hidden="true"></div>
+        <div class="film-grain" aria-hidden="true"></div>
+        <div class="hero-scrim-top" aria-hidden="true"></div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content" id="heroContent">
+        <h1 class="hero-headline" data-reveal-words>We build what East Africa is becoming.</h1>
+
+        <p class="hero-sub" data-reveal-fade>
+          Aura Group designs and delivers commercial and residential landmarks across East Africa — engineered for long-term value, the region's climate, and realized in partnership with international investors and design firms.
+        </p>
+
+        <div class="hero-ctas" data-reveal-fade>
+          <a href="developments.html" class="btn btn-fill" data-magnetic>Start a development</a>
+          <a href="residences.html" class="btn btn-outline" data-magnetic>Find your residence</a>
+        </div>
+
+        <div class="value-strip" data-reveal-fade>
+          <div class="value-item">Built for long-term value</div>
+          <div class="value-item">Regional expertise, global partners</div>
+          <div class="value-item">On-time, on-budget delivery</div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" id="scrollCue">
+        <span>Scroll to explore</span>
+        <div class="track"></div>
+      </div>
+
+    </div>
+  </section>
+
+ 
+<section class="s2" id="track-record">
+
+  <!-- ambient marquee band — pure decorative motion, pauses under reduced-motion -->
+  <div class="s2-marquee" aria-hidden="true">
+    <div class="s2-marquee-track">
+      <span>Commercial&nbsp;&nbsp;—&nbsp;&nbsp;Residential&nbsp;&nbsp;—&nbsp;&nbsp;Mixed-Use&nbsp;&nbsp;—&nbsp;&nbsp;Master Planning&nbsp;&nbsp;—&nbsp;&nbsp;</span>
+      <span>Commercial&nbsp;&nbsp;—&nbsp;&nbsp;Residential&nbsp;&nbsp;—&nbsp;&nbsp;Mixed-Use&nbsp;&nbsp;—&nbsp;&nbsp;Master Planning&nbsp;&nbsp;—&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <div class="s2-inner">
+    <span class="s2-index">02 — Track record</span>
+
+    <h2 class="s2-headline" data-reveal-words>
+      Built to perform, not just to impress.
+    </h2>
+
+    <p class="s2-sub" data-reveal-fade>
+      Every Aura Group development is measured against one standard — long-term
+      value, for the investors who fund it and the people who live and work in it.
+    </p>
+
+    <!-- STATS: replace data-count-to values with verified figures before launch -->
+    <div class="s2-stats">
+      <div class="s2-stat" data-reveal-fade>
+        <span class="s2-stat-number"><span data-count-to="12">0</span>+</span>
+        <span class="s2-stat-label">Years across East Africa (sample)</span>
+      </div>
+      <div class="s2-stat" data-reveal-fade>
+        <span class="s2-stat-number"><span data-count-to="30">0</span>+</span>
+        <span class="s2-stat-label">Developments delivered (sample)</span>
+      </div>
+      <div class="s2-stat" data-reveal-fade>
+        <span class="s2-stat-number"><span data-count-to="180">0</span>K+</span>
+        <span class="s2-stat-label">Square meters built (sample)</span>
+      </div>
+      <div class="s2-stat" data-reveal-fade>
+        <span class="s2-stat-number"><span data-count-to="5">0</span></span>
+        <span class="s2-stat-label">Countries active (sample)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- SECTION 03 — CORE SERVICES / CAPABILITIES GRID   -->
+<!-- ============================================= -->
+<section class="s3" id="services">
+  <div class="s3-inner">
+    <span class="s3-index">03 — Capabilities</span>
+
+    <h2 class="s3-headline" data-reveal-words>Everything a development needs, under one roof.</h2>
+
+    <p class="s3-sub" data-reveal-fade>
+      From the first feasibility study to the final handover, Aura Group carries
+      every development in-house — reducing risk, and keeping every party aligned
+      on one outcome.
+    </p>
+
+    <div class="s3-grid">
+
+      <article class="s3-card" data-reveal-fade>
+        <span class="s3-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg>
+        </span>
+        <h3>Development &amp; Planning</h3>
+        <p>Site acquisition, feasibility studies, and master planning that set every project up to perform for decades, not just at launch.</p>
+      </article>
+
+      <article class="s3-card" data-reveal-fade>
+        <span class="s3-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3 L15 12 L12 21 L9 12 Z"/></svg>
+        </span>
+        <h3>Architecture &amp; Design</h3>
+        <p>Realized in partnership with leading international design firms, shaped around the climate, culture, and character of each site.</p>
+      </article>
+
+      <article class="s3-card" data-reveal-fade>
+        <span class="s3-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21 L4 6 L14 6"/><path d="M14 6 L20 6"/><path d="M14 6 L14 10"/><path d="M9 21 L9 14 L17 14 L17 21"/></svg>
+        </span>
+        <h3>Construction &amp; Delivery</h3>
+        <p>In-house project management that keeps every development on schedule and on budget, from groundbreaking to handover.</p>
+      </article>
+
+      <article class="s3-card" data-reveal-fade>
+        <span class="s3-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19 L4 5"/><path d="M4 19 L20 19"/><path d="M7 15 L11 11 L14 13 L19 7"/></svg>
+        </span>
+        <h3>Investment &amp; Partnerships</h3>
+        <p>Structured opportunities for institutional and private investors seeking long-term exposure to East Africa's built environment.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 04 — FEATURED DEVELOPMENTS
+     ========================================================= -->
+<section class="s3" id="featured-developments">
+  <div class="s4-inner">
+
+    <div class="s4-heading">
+      <span class="s4-index">04 — Selected work</span>
+      <h2 class="s4-headline" data-reveal-words>Spaces that reward a second look.</h2>
+      <p class="s4-sub" data-reveal-fade>
+        A selection of developments across East Africa — each one shaped by
+        its site, its climate, and the people who use it.
+      </p>
+    </div>
+
+    <div class="s4-grid">
+
+      <a href="developments.html" class="s4-item s4-item--large" data-reveal-scale>
+        <div class="s4-item-media" data-bg="assets/dev-01.jpg"></div>
+        <div class="s4-item-overlay"></div>
+        <div class="s4-item-caption">
+          <span class="s4-item-name">The Meridian</span>
+          <span class="s4-item-meta">Juba, South Sudan · Mixed-Use</span>
+        </div>
+      </a>
+
+      <a href="developments.html" class="s4-item" data-reveal-scale>
+        <div class="s4-item-media" data-bg="assets/dev-02.jpg"></div>
+        <div class="s4-item-overlay"></div>
+        <div class="s4-item-caption">
+          <span class="s4-item-name">The Crest</span>
+          <span class="s4-item-meta">Muyenga, Uganda · Residential</span>
+        </div>
+      </a>
+
+      <a href="developments.html" class="s4-item" data-reveal-scale>
+        <div class="s4-item-media" data-bg="assets/dev-03.jpg"></div>
+        <div class="s4-item-overlay"></div>
+        <div class="s4-item-caption">
+          <span class="s4-item-name">Highland Business Park</span>
+          <span class="s4-item-meta">Nairobi, Kenya · Commercial</span>
+        </div>
+      </a>
+
+      <a href="developments.html" class="s4-item s4-item--wide" data-reveal-scale>
+        <div class="s4-item-media" data-bg="assets/dev-04.jpg"></div>
+        <div class="s4-item-overlay"></div>
+        <div class="s4-item-caption">
+          <span class="s4-item-name">Aura Horizon Villa</span>
+          <span class="s4-item-meta">Kigali, Rwanda · Residential</span>
+        </div>
+      </a>
+
+      <a href="developments.html" class="s4-item" data-reveal-scale>
+        <div class="s4-item-media" data-bg="assets/dev-05.jpg"></div>
+        <div class="s4-item-overlay"></div>
+        <div class="s4-item-caption">
+          <span class="s4-item-name">The Exchange Arcade</span>
+          <span class="s4-item-meta">Dar es Salaam, Tanzania · Commercial</span>
+        </div>
+      </a>
+
+      <a href="developments.html" class="s4-item" data-reveal-scale>
+        <div class="s4-item-media" data-bg="assets/dev-06.jpg"></div>
+        <div class="s4-item-overlay"></div>
+        <div class="s4-item-caption">
+          <span class="s4-item-name">Entoto View Residences</span>
+          <span class="s4-item-meta">Addis Ababa, Ethiopia · Residential</span>
+        </div>
+      </a>
+
+      <!-- floating cursor label, positioned via JS on desktop hover -->
+      <div class="s4-cursor-label" id="s4CursorLabel" aria-hidden="true">View project</div>
+    </div>
+
+    <a href="developments.html" class="s4-view-all" data-reveal-fade data-magnetic>
+      View all developments
+    </a>
+
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 05 — THE PROMISE (manifesto / delivery commitment)
+     ========================================================= -->
+<section class="s5" id="the-promise">
+  <div class="s5-inner">
+
+    <span class="s5-index" data-reveal-fade>05 — Our commitment</span>
+
+    <h2 class="s5-headline" data-reveal-words>
+      Every development is a promise — scoped, resourced, and delivered.
+    </h2>
+
+    <p class="s5-sub" data-reveal-fade>
+      From first contract to final handover, every phase is costed, scheduled,
+      and reported — so investors see exactly where their capital stands, and
+      clients know exactly when to expect their keys.
+    </p>
+
+    <div class="s5-signature-block" data-reveal-fade>
+      <span class="s5-signature" id="s5Signature">Aura Group International</span>
+
+      <svg class="s5-mark" viewBox="0 0 120 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2"  y="14" width="8" height="12" rx="1" fill="currentColor"/>
+        <rect x="18" y="8"  width="8" height="18" rx="1" fill="currentColor"/>
+        <rect x="34" y="0"  width="8" height="26" rx="1" fill="currentColor"/>
+        <rect x="50" y="10" width="8" height="16" rx="1" fill="currentColor"/>
+        <rect x="66" y="4"  width="8" height="22" rx="1" fill="currentColor"/>
+      </svg>
+
+      <span class="s5-signature-caption">Delivered across East Africa, since day one.</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 06 — WHAT WE DO 
+     ========================================================= -->
+<section class="s6" id="what-we-do">
+
+  <div class="s6-head">
+    <span class="s6-index">06 — What we do</span>
+    <h2 class="s6-headline">Four disciplines. One accountable team.</h2>
+  </div>
+
+  <ul class="s6-stack">
+
+    <li class="s6-card" data-img="assets/service-design.jpg">
+      <div class="s6-card-inner">
+        <div class="s6-card-img" data-bg="assets/service-design.jpg"></div>
+        <div class="s6-card-scrim"></div>
+        <div class="s6-card-dim"></div>
+        <button class="s6-card-btn" type="button" aria-haspopup="dialog">
+          <span class="s6-card-top">
+            <span class="s6-card-number">01</span>
+            <span class="s6-card-tag">Architecture &amp; interiors</span>
+          </span>
+          <span class="s6-card-bottom">
+            <span class="s6-card-title">Design</span>
+            <span class="s6-card-plus" aria-hidden="true"></span>
+          </span>
+        </button>
+        <p class="s6-card-copy" hidden>Architecture and interior design shaped by climate, site, and how the space will actually be used.</p>
+      </div>
+    </li>
+
+    <li class="s6-card" data-img="assets/service-build.jpg">
+      <div class="s6-card-inner">
+        <div class="s6-card-img" data-bg="assets/service-build.jpg"></div>
+        <div class="s6-card-scrim"></div>
+        <div class="s6-card-dim"></div>
+        <button class="s6-card-btn" type="button" aria-haspopup="dialog">
+          <span class="s6-card-top">
+            <span class="s6-card-number">02</span>
+            <span class="s6-card-tag">Construction &amp; delivery</span>
+          </span>
+          <span class="s6-card-bottom">
+            <span class="s6-card-title">Build</span>
+            <span class="s6-card-plus" aria-hidden="true"></span>
+          </span>
+        </button>
+        <p class="s6-card-copy" hidden>Construction and project delivery, managed in-house from groundbreaking to handover.</p>
+      </div>
+    </li>
+
+    <li class="s6-card" data-img="assets/service-manage.jpg">
+      <div class="s6-card-inner">
+        <div class="s6-card-img" data-bg="assets/service-manage.jpg"></div>
+        <div class="s6-card-scrim"></div>
+        <div class="s6-card-dim"></div>
+        <button class="s6-card-btn" type="button" aria-haspopup="dialog">
+          <span class="s6-card-top">
+            <span class="s6-card-number">03</span>
+            <span class="s6-card-tag">Facilities &amp; asset care</span>
+          </span>
+          <span class="s6-card-bottom">
+            <span class="s6-card-title">Manage</span>
+            <span class="s6-card-plus" aria-hidden="true"></span>
+          </span>
+        </button>
+        <p class="s6-card-copy" hidden>Facilities and asset management that protects the long-term value of what's been built.</p>
+      </div>
+    </li>
+
+    <li class="s6-card" data-img="assets/service-invest.jpg">
+      <div class="s6-card-inner">
+        <div class="s6-card-img" data-bg="assets/service-invest.jpg"></div>
+        <div class="s6-card-scrim"></div>
+        <div class="s6-card-dim"></div>
+        <button class="s6-card-btn" type="button" aria-haspopup="dialog">
+          <span class="s6-card-top">
+            <span class="s6-card-number">04</span>
+            <span class="s6-card-tag">Development &amp; advisory</span>
+          </span>
+          <span class="s6-card-bottom">
+            <span class="s6-card-title">Invest</span>
+            <span class="s6-card-plus" aria-hidden="true"></span>
+          </span>
+        </button>
+        <p class="s6-card-copy" hidden>Development structuring and investment advisory for partners entering the East African market.</p>
+      </div>
+    </li>
+
+  </ul>
+
+  <!-- full-image viewer: expands out of the clicked card -->
+  <div class="s6-viewer" id="s6Viewer" role="dialog" aria-modal="true" aria-label="Service detail">
+    <div class="s6-viewer-img" id="s6ViewerImg"></div>
+    <div class="s6-viewer-scrim"></div>
+    <button class="s6-viewer-close" id="s6ViewerClose" type="button" aria-label="Close">
+      <span></span><span></span>
+    </button>
+    <div class="s6-viewer-content">
+      <span class="s6-viewer-number s6-stagger" id="s6ViewerNumber"></span>
+      <h3 class="s6-viewer-title s6-stagger" id="s6ViewerTitle"></h3>
+      <p class="s6-viewer-desc s6-stagger" id="s6ViewerDesc"></p>
+    </div>
+  </div>
+
+</section>
+
+<!-- =========================================================
+     SECTION 07 — OUR AMBITION 
+     ========================================================= -->
+<section class="s7" id="ambition">
+  <div class="s7-scaffold" id="s7Scaffold">
+    <div class="s7-stage" id="s7Stage">
+
+      <div class="s7-glow" aria-hidden="true"></div>
+
+      <div class="s7-copy">
+        <span class="s7-index" data-reveal-fade>07 — Our ambition</span>
+
+        <h2 class="s7-headline" data-reveal-words>Project by project, a region takes shape.</h2>
+
+        <p class="s7-sub" data-reveal-fade>
+          Every development we deliver raises the standard for the next — drawing
+          capital, tenants, and talent to the cities we build in.
+        </p>
+
+        <div class="s7-ctas" data-reveal-fade>
+          <a href="developments.html" class="s7-btn s7-btn--fill" data-magnetic>Start a development</a>
+          <a href="residences.html" class="s7-btn s7-btn--outline" data-magnetic>Find your residence</a>
+        </div>
+      </div>
+
+      <svg class="s7-skyline" viewBox="0 0 1600 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="s7Body" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2a3a5c"/>
+            <stop offset="1" stop-color="#16203a"/>
+          </linearGradient>
+          <!-- unlit windows -->
+          <pattern id="s7WinPat" width="16" height="20" patternUnits="userSpaceOnUse">
+            <rect x="5" y="6" width="6" height="9" fill="#E6E1D9"/>
+          </pattern>
+          <!-- irregular lit windows -->
+          <pattern id="s7LitPat" width="48" height="40" patternUnits="userSpaceOnUse">
+            <rect x="5"  y="6"  width="6" height="9" fill="#e9b77e"/>
+            <rect x="37" y="6"  width="6" height="9" fill="#e9b77e"/>
+            <rect x="21" y="26" width="6" height="9" fill="#e9b77e"/>
+            <rect x="5"  y="26" width="6" height="9" fill="#e9b77e"/>
+          </pattern>
+          <clipPath id="s7Clip"><rect x="0" y="0" width="1600" height="380"/></clipPath>
+        </defs>
+
+        <g clip-path="url(#s7Clip)">
+        <g class="s7-bldg" data-rank="14" style="--h:114">
+          <rect class="s7-body" x="14" y="266" width="90" height="114"/>
+          <rect class="s7-win" x="14" y="274" width="90" height="106"/>
+          <rect class="s7-lit" x="14" y="274" width="90" height="106"/>
+        </g>
+        <g class="s7-bldg" data-rank="12" style="--h:120">
+          <rect class="s7-body" x="118" y="260" width="70" height="120"/>
+          <rect class="s7-win" x="118" y="268" width="70" height="112"/>
+          <rect class="s7-lit" x="118" y="268" width="70" height="112"/>
+        </g>
+        <g class="s7-bldg" data-rank="10" style="--h:138">
+          <rect class="s7-body" x="199" y="242" width="110" height="138"/>
+          <rect class="s7-win" x="199" y="250" width="110" height="130"/>
+          <rect class="s7-lit" x="199" y="250" width="110" height="130"/>
+        </g>
+        <g class="s7-bldg" data-rank="8" style="--h:159">
+          <rect class="s7-body" x="318" y="221" width="80" height="159"/>
+          <rect class="s7-win" x="318" y="229" width="80" height="151"/>
+          <rect class="s7-lit" x="318" y="229" width="80" height="151"/>
+        </g>
+        <g class="s7-bldg" data-rank="6" style="--h:211">
+          <rect class="s7-body" x="409" y="169" width="100" height="211"/>
+          <rect class="s7-win" x="409" y="177" width="100" height="203"/>
+          <rect class="s7-lit" x="409" y="177" width="100" height="203"/>
+        </g>
+        <g class="s7-bldg" data-rank="4" style="--h:218">
+          <rect class="s7-body" x="518" y="162" width="75" height="218"/>
+          <rect class="s7-win" x="518" y="170" width="75" height="210"/>
+          <rect class="s7-lit" x="518" y="170" width="75" height="210"/>
+        </g>
+        <g class="s7-bldg" data-rank="2" style="--h:268">
+          <rect class="s7-body" x="602" y="112" width="120" height="268"/>
+          <rect class="s7-win" x="602" y="120" width="120" height="260"/>
+          <rect class="s7-lit" x="602" y="120" width="120" height="260"/>
+        </g>
+        <g class="s7-bldg" data-rank="0" style="--h:307">
+          <rect class="s7-body" x="735" y="73" width="85" height="307"/>
+          <rect class="s7-win" x="735" y="81" width="85" height="299"/>
+          <rect class="s7-lit" x="735" y="81" width="85" height="299"/>
+          <rect class="s7-cap" x="735" y="73" width="85" height="3"/>
+        </g>
+        <g class="s7-bldg" data-rank="1" style="--h:316">
+          <rect class="s7-body" x="831" y="64" width="90" height="316"/>
+          <rect class="s7-win" x="831" y="72" width="90" height="308"/>
+          <rect class="s7-lit" x="831" y="72" width="90" height="308"/>
+          <rect class="s7-cap" x="831" y="64" width="90" height="3"/>
+        </g>
+        <g class="s7-bldg" data-rank="3" style="--h:260">
+          <rect class="s7-body" x="934" y="120" width="70" height="260"/>
+          <rect class="s7-win" x="934" y="128" width="70" height="252"/>
+          <rect class="s7-lit" x="934" y="128" width="70" height="252"/>
+        </g>
+        <g class="s7-bldg" data-rank="5" style="--h:213">
+          <rect class="s7-body" x="1016" y="167" width="110" height="213"/>
+          <rect class="s7-win" x="1016" y="175" width="110" height="205"/>
+          <rect class="s7-lit" x="1016" y="175" width="110" height="205"/>
+        </g>
+        <g class="s7-bldg" data-rank="7" style="--h:168">
+          <rect class="s7-body" x="1134" y="212" width="80" height="168"/>
+          <rect class="s7-win" x="1134" y="220" width="80" height="160"/>
+          <rect class="s7-lit" x="1134" y="220" width="80" height="160"/>
+        </g>
+        <g class="s7-bldg" data-rank="9" style="--h:163">
+          <rect class="s7-body" x="1223" y="217" width="100" height="163"/>
+          <rect class="s7-win" x="1223" y="225" width="100" height="155"/>
+          <rect class="s7-lit" x="1223" y="225" width="100" height="155"/>
+        </g>
+        <g class="s7-bldg" data-rank="11" style="--h:132">
+          <rect class="s7-body" x="1334" y="248" width="75" height="132"/>
+          <rect class="s7-win" x="1334" y="256" width="75" height="124"/>
+          <rect class="s7-lit" x="1334" y="256" width="75" height="124"/>
+        </g>
+        <g class="s7-bldg" data-rank="13" style="--h:107">
+          <rect class="s7-body" x="1423" y="273" width="120" height="107"/>
+          <rect class="s7-win" x="1423" y="281" width="120" height="99"/>
+          <rect class="s7-lit" x="1423" y="281" width="120" height="99"/>
+        </g>
+        <g class="s7-bldg" data-rank="15" style="--h:95">
+          <rect class="s7-body" x="1556" y="285" width="85" height="95"/>
+          <rect class="s7-win" x="1556" y="293" width="85" height="87"/>
+          <rect class="s7-lit" x="1556" y="293" width="85" height="87"/>
+        </g>
+        </g>
+
+        <rect x="0" y="380" width="1600" height="40" fill="#0e1524"/>
+        <rect x="0" y="380" width="1600" height="1.5" fill="#c98f57" opacity="0.45"/>
+      </svg>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FOOTER — closing section (not numbered)
+     ========================================================= -->
+<footer class="ft" id="site-footer">
+  <div class="ft-inner">
+
+    <div class="ft-top">
+
+      <div class="ft-brand" data-ft-reveal>
+        <a href="index.html" class="nav-mark">
+         <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+          <span class="nav-mark-text">
+           <span class="n1">Aura Group</span>
+           <span class="n2">International</span>
+          </span>
+        </a>
+        <p class="ft-tagline">
+          Architecture, engineering, and construction across East Africa —
+          delivered in partnership with international investors and design firms.
+        </p>
+      </div>
+
+      <nav class="ft-col" aria-label="Explore" data-ft-reveal>
+        <h3 class="ft-heading">Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="developments.html">Developments</a></li>
+          <li><a href="residences.html">Residences</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="ft-col" aria-label="Services" data-ft-reveal>
+        <h3 class="ft-heading">What we do</h3>
+        <ul>
+          <li><a href="index.html#services">Design</a></li>
+          <li><a href="index.html#services">Build</a></li>
+          <li><a href="index.html#services">Manage</a></li>
+          <li><a href="index.html#services">Invest</a></li>
+        </ul>
+      </nav>
+
+      <div class="ft-col" data-ft-reveal>
+        <h3 class="ft-heading">Get in touch</h3>
+        <address class="ft-address">
+          Moi Avenue<br>
+          Nairobi, Kenya
+        </address>
+        <ul>
+          <li><a href="#">contact@example.com</a></li>
+          <li><a href="#">+256 700 000 000/ +254 700 000 000</a></li>
+        </ul>
+        <ul class="ft-social">
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- giant closing wordmark: JS splits it into letters and fits it to the width -->
+    <div class="ft-wordmark-wrap" aria-hidden="true">
+      <div class="ft-wordmark" id="ftWordmark">AURA GROUP</div>
+      <span class="ft-wordmark-sub">International</span>
+    </div>
+
+    <div class="ft-bottom">
+      <p class="ft-copy">© <span id="ftYear">2026</span> Aura Group International. All rights reserved.</p>
+      <p class="ft-copy"> Concept project by Cephas Waat Gai</p> 
+      <div class="ft-legal">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+      </div>
+      <button class="ft-top-btn" id="ftTopBtn" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 20V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</footer>
+
+<!-- =========================================================
+     FLOATING WHATSAPP BUTTON (bottom right, site-wide)
+     ========================================================= -->
+<a class="wa-float"
+   href="https://wa.me/message/JAJZNVM3M2VTN1"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Aura Group on WhatsApp">
+
+  <span class="wa-label" aria-hidden="true">Chat with the dev on WhatsApp</span>
+
+  <span class="wa-icon">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <!-- chat bubble with tail -->
+      <path fill="currentColor" d="M16 3C8.82 3 3 8.82 3 16c0 2.4.66 4.65 1.8 6.58L3.2 28.8l6.4-1.58A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3z"/>
+      <!-- phone handset -->
+      <path fill="#fff" transform="translate(7.2 7.2) scale(0.7)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </svg>
+  </span>
+</a>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+

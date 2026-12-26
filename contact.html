@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Aura Group International</title>
+<meta name="description" content="Start a conversation with Aura Group International about your development, investment, or residence in East Africa.">
+
+<meta property="og:title" content="Contact — Aura Group International">
+<meta property="og:description" content="Tell us about your project. We reply within one business day.">
+<meta property="og:image" content="assets/images/og-image.jpg">
+
+<link rel="icon" href="assets/images/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- styles.css supplies the shared header, mobile menu, buttons and brand tokens -->
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<div class="concept-banner">Concept website. The company, projects, partners, people and figures are fictional.</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="nav-mark">
+      <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+      <span class="nav-mark-text">
+        <span class="n1">Aura Group</span>
+        <span class="n2">International</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="developments.html">Developments</a>
+      <a href="residences.html">Residences</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-outline btn-small" data-magnetic>Enquire now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="developments.html">Developments</a>
+    <a href="residences.html">Residences</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="contact.html" class="btn btn-fill">Enquire now</a>
+</div>
+
+<main id="main" class="ct">
+
+  <!-- ======================= INTRO ======================= -->
+  <section class="ct-intro">
+    <div class="ct-wrap">
+      <span class="ct-index">Contact</span>
+      <h1 class="ct-title">Start the conversation.</h1>
+      <p class="ct-lead">
+        Tell us a little about your project. A member of our team will reply
+        within one business day.
+      </p>
+    </div>
+  </section>
+
+  <!-- ======================= FORM + DETAILS ======================= -->
+  <section class="ct-main">
+    <div class="ct-wrap">
+
+      <div class="ct-grid">
+
+        <div class="ct-form-col" data-ct-reveal>
+          <h2 class="ct-form-title">Send us a message</h2>
+
+          <!--
+            FORM SETUP — the form is NOT connected to anything yet.
+            Create a free form endpoint (Formspree, Getform, Netlify Forms, or your
+            own server), then paste its URL into data-endpoint below. Until you do,
+            the page runs in demo mode: it shows the thank-you message but sends nothing.
+          -->
+          <div id="ctFormWrap">
+            <form class="ct-form" id="ctForm" method="post" novalidate data-endpoint="YOUR_FORM_ENDPOINT">
+              <div class="ct-fields">
+
+                <div class="ct-field">
+                  <label for="ct-name">Full name</label>
+                  <input type="text" id="ct-name" name="name" autocomplete="name" required aria-describedby="err-name">
+                  <span class="ct-error" id="err-name" role="alert"></span>
+                </div>
+
+                <div class="ct-field">
+                  <label for="ct-email">Email address</label>
+                  <input type="email" id="ct-email" name="email" autocomplete="email" required aria-describedby="err-email">
+                  <span class="ct-error" id="err-email" role="alert"></span>
+                </div>
+
+                <div class="ct-field">
+                  <label for="ct-phone">Phone / WhatsApp <span class="ct-optional">(optional)</span></label>
+                  <input type="tel" id="ct-phone" name="phone" autocomplete="tel">
+                  <span class="ct-error" aria-hidden="true"></span>
+                </div>
+
+                <div class="ct-field">
+                  <label for="ct-topic">I would like to</label>
+                  <select id="ct-topic" name="topic" required aria-describedby="err-topic">
+                    <option value="" selected disabled>Choose one</option>
+                    <option value="development">Discuss a development</option>
+                    <option value="visit">Book a site visit</option>
+                    <option value="portfolio">Request your portfolio</option>
+                    <option value="team">Speak to your team</option>
+                    <option value="other">Ask something else</option>
+                  </select>
+                  <span class="ct-error" id="err-topic" role="alert"></span>
+                </div>
+
+                <div class="ct-field ct-field--full">
+                  <label for="ct-message">Tell us about your project</label>
+                  <textarea id="ct-message" name="message" required aria-describedby="err-message"></textarea>
+                  <span class="ct-error" id="err-message" role="alert"></span>
+                </div>
+
+                <!-- anti-spam honeypot: leave empty, hidden from real visitors -->
+                <div class="ct-hp" aria-hidden="true">
+                  <label for="ct-company">Company</label>
+                  <input type="text" id="ct-company" name="company" tabindex="-1" autocomplete="off">
+                </div>
+
+              </div>
+
+              <p class="ct-consent">
+                We use your details only to respond to this enquiry. See our
+                <a href="privacy.html">privacy policy</a>.
+              </p>
+
+              <button type="submit" class="ct-submit" id="ctSubmit" data-magnetic>Send message</button>
+              <p class="ct-status" id="ctStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="ct-success" id="ctSuccess" hidden>
+            <h3 class="ct-success-title">Demo form: your message was not sent.</h3>
+            <p>A member of our team will be in touch within one business day.
+               If your enquiry is urgent, message us on WhatsApp.</p>
+            <button type="button" id="ctAgain">Send another message</button>
+          </div>
+        </div>
+
+        <aside class="ct-card" data-ct-reveal>
+          <h2 class="ct-card-title">Reach us directly</h2>
+
+          <div class="ct-detail">
+            <span class="ct-detail-label">Head office</span>
+            <address class="ct-detail-value">
+              Moi Avenue<br>
+              Nairobi, Kenya
+            </address>
+          </div>
+
+          <div class="ct-detail">
+            <span class="ct-detail-label">Email</span>
+            <span class="ct-detail-value"><a href="#">contact@example.com</a></span>
+          </div>
+
+          <div class="ct-detail">
+            <span class="ct-detail-label">Phone</span>
+            <span class="ct-detail-value"><a href="#"> +254 700 000 000</a></span>
+          </div>
+
+          <div class="ct-detail">
+            <span class="ct-detail-label">Opening hours</span>
+            <span class="ct-detail-value">Monday to Friday, 08:00 to 17:00 <br>Saturday, 10:00 to 14:00 <br> Sunday, Closed</span>
+          </div>
+
+          <a class="ct-whatsapp" href="https://wa.me/message/JAJZNVM3M2VTN1" target="_blank" rel="noopener noreferrer">
+            Message us on WhatsApp
+          </a>
+        </aside>
+
+      </div>
+
+      <!-- ======================= WHAT HAPPENS NEXT ======================= -->
+      <div class="ct-steps" data-ct-reveal>
+        <h2 class="ct-steps-title">What happens next</h2>
+        <ol class="ct-steps-list">
+          <li>
+            <span class="ct-step-number">01</span>
+            <h3 class="ct-step-title">We read your brief</h3>
+            <p class="ct-step-desc">Your enquiry goes straight to the right person on our team.</p>
+          </li>
+          <li>
+            <span class="ct-step-number">02</span>
+            <h3 class="ct-step-title">We reply</h3>
+            <p class="ct-step-desc">Within one business day, with questions or a proposed time to talk.</p>
+          </li>
+          <li>
+            <span class="ct-step-number">03</span>
+            <h3 class="ct-step-title">We meet</h3>
+            <p class="ct-step-desc">A call, a site visit, or a walk through relevant projects, whichever suits you.</p>
+          </li>
+        </ol>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER — closing section (not numbered)
+     ========================================================= -->
+<footer class="ft" id="site-footer">
+  <div class="ft-inner">
+
+    <div class="ft-top">
+
+      <div class="ft-brand" data-ft-reveal>
+        <a href="index.html" class="nav-mark">
+         <img src="assets/logo_symbol-removebg-preview.png" alt="Aura Group International" class="nav-mark-logo">
+          <span class="nav-mark-text">
+           <span class="n1">Aura Group</span>
+           <span class="n2">International</span>
+          </span>
+        </a>
+        <p class="ft-tagline">
+          Architecture, engineering, and construction across East Africa —
+          delivered in partnership with international investors and design firms.
+        </p>
+      </div>
+
+      <nav class="ft-col" aria-label="Explore" data-ft-reveal>
+        <h3 class="ft-heading">Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="developments.html">Developments</a></li>
+          <li><a href="residences.html">Residences</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="ft-col" aria-label="Services" data-ft-reveal>
+        <h3 class="ft-heading">What we do</h3>
+        <ul>
+          <li><a href="index.html#services">Design</a></li>
+          <li><a href="index.html#services">Build</a></li>
+          <li><a href="index.html#services">Manage</a></li>
+          <li><a href="index.html#services">Invest</a></li>
+        </ul>
+      </nav>
+
+      <div class="ft-col" data-ft-reveal>
+        <h3 class="ft-heading">Get in touch</h3>
+        <address class="ft-address">
+          Moi Avenue<br>
+          Nairobi, Kenya
+        </address>
+        <ul>
+          <li><a href="#">contact@example.com</a></li>
+          <li><a href="#">+256 700 000 000/ +254 700 000 000</a></li>
+        </ul>
+        <ul class="ft-social">
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- giant closing wordmark: JS splits it into letters and fits it to the width -->
+    <div class="ft-wordmark-wrap" aria-hidden="true">
+      <div class="ft-wordmark" id="ftWordmark">AURA GROUP</div>
+      <span class="ft-wordmark-sub">International</span>
+    </div>
+
+    <div class="ft-bottom">
+      <p class="ft-copy">© <span id="ftYear">2026</span> Aura Group International. All rights reserved.</p>
+      <p class="ft-copy"> Concept project by P. Waat Gai</p> 
+      <div class="ft-legal">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+      </div>
+      <button class="ft-top-btn" id="ftTopBtn" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 20V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</footer>
+
+<!-- =========================================================
+     FLOATING WHATSAPP BUTTON (bottom right, site-wide)
+     ========================================================= -->
+<a class="wa-float"
+   href="https://wa.me/message/JAJZNVM3M2VTN1"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Aura Group on WhatsApp">
+
+  <span class="wa-label" aria-hidden="true">Chat with the dev on WhatsApp</span>
+
+  <span class="wa-icon">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <!-- chat bubble with tail -->
+      <path fill="currentColor" d="M16 3C8.82 3 3 8.82 3 16c0 2.4.66 4.65 1.8 6.58L3.2 28.8l6.4-1.58A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3z"/>
+      <!-- phone handset -->
+      <path fill="#fff" transform="translate(7.2 7.2) scale(0.7)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </svg>
+  </span>
+</a>
+
+</main>
+
+<script src="script.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
